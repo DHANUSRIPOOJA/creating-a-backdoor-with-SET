@@ -23,43 +23,37 @@ Open terminal and try execute some kali linux commands
 Social Engineering attacks are the various cons used by the hackers to trick people into providing sensitive data to the attackers. 
 The command sudo setoolkit in the prompt gives menu with set prompt:
 ## OUTPUT
-<img width="1326" height="670" alt="image" src="https://github.com/user-attachments/assets/31d3ebef-7c0f-495a-8e3d-6604fcea562f" />
-
-<img width="902" height="598" alt="image" src="https://github.com/user-attachments/assets/73c1fb21-0ad7-4209-95f9-c99dd84971f1" />
-
+<img width="683" height="491" alt="Screenshot 2026-11-26 102352" src="https://github.com/user-attachments/assets/e6c8f728-3a61-4113-8aca-e66426573383" />
 
 
 
 The command sudo setoolkit in the prompt gives menu with set prompt. Select menu1 for Social Engineering Attacks:
 ## OUTPUT
-
-<img width="910" height="254" alt="image" src="https://github.com/user-attachments/assets/1ecbbcd1-051a-4c63-8d45-abfcb01f8bde" />
+<img width="959" height="539" alt="Screenshot 2026-11-26 102443" src="https://github.com/user-attachments/assets/a0e1d86e-a4a5-44c2-858e-9a4e1484e9a0" />
 
 
 
 It displays the following menu and select 2 for Website Attack Vectors:
 ## OUTPUT
-<img width="1339" height="731" alt="image" src="https://github.com/user-attachments/assets/5a80eb22-eab1-4ecc-88b2-a93e3fcfa8d3" />
+<img width="959" height="530" alt="Screenshot 2026-11-26 102515" src="https://github.com/user-attachments/assets/1e873395-e345-4a05-89f2-7cf52dba214c" />
 
 
 
 The Credential Harvester Attack Method displays the following menu. In this menu1 for Web Templates is selected:
 ## OUTPUT
-<img width="1327" height="712" alt="image" src="https://github.com/user-attachments/assets/58be7760-c604-4dfb-8f5d-55ceb701d5d4" />
-
-<img width="1331" height="701" alt="image" src="https://github.com/user-attachments/assets/9fbdafa1-a861-450a-8e51-8c733c22c4b2" />
+<img width="959" height="536" alt="Screenshot 2026-11-26 102552" src="https://github.com/user-attachments/assets/4feab8d2-3506-4873-9618-9e8747509b74" />
 
 
 It shows the following screen in which the ip address of the attacker need to be given which is the default value:
 ## OUTPUT
-<img width="1358" height="684" alt="image" src="https://github.com/user-attachments/assets/0dada588-0285-4a1e-ab19-a37e15cc34ba" />
+<img width="959" height="378" alt="image" src="https://github.com/user-attachments/assets/7db26c3a-d1fb-47b9-8300-54e1a339e40f" />
 
 
 
 
 It shows the following screen in which the option Google can be selected:
 ## OUTPUT
-<img width="1340" height="714" alt="image" src="https://github.com/user-attachments/assets/704a5f96-b4a8-492f-b746-47ad11117c20" />
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/a6224818-3764-4efe-9ef5-a4158e41c976" />
 
 
 
@@ -67,28 +61,26 @@ It shows the following screen in which the option Google can be selected:
 
 SET starts my Kali Linux Webserver on port 80, with the fake Google account login page. The setup is done:
 ## OUTPUT
-
-<img width="1920" height="1080" alt="Screenshot (474)" src="https://github.com/user-attachments/assets/623b6b69-744a-4e53-abef-eb9a3683c2a5" />
-<img width="1054" height="174" alt="image" src="https://github.com/user-attachments/assets/9eb0eaa1-ce7c-40cf-bdd6-49a7299dd960" />
+<img width="627" height="497" alt="image" src="https://github.com/user-attachments/assets/405efd9c-ce4a-4c5c-af13-e8227b663a4e" />
 
 
 
 In windows IE, on giving the url http://192.168.1.2 (use appropriate IP address), the fake Google page is displayed. The victim can enter the username and password
 ## OUTPUT
-<img width="1920" height="1080" alt="Screenshot (474)" src="https://github.com/user-attachments/assets/90ad4dee-23b6-4c7d-bb26-bb3b1d7626ae" />
+<img width="522" height="364" alt="Screenshot 2026-11-26 104109" src="https://github.com/user-attachments/assets/8d72c07f-bbc4-4a23-b68d-4a02f1279b4e" />
+
 
 
 SET logs the information regarding the Google credentials:
 ## OUTPUT
-<img width="1920" height="1080" alt="Screenshot (475)" src="https://github.com/user-attachments/assets/5e8d51c4-ae0d-45a8-bd3b-747a9ae71045" />
+<img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/cacb49b8-2bc1-4519-a6a1-90e6ae0f29bd" />
+
 
 
 
 SET logs the information in the xml file under /root/.set directory:
 ## OUTPUT
-<img width="1340" height="392" alt="image" src="https://github.com/user-attachments/assets/87376b99-d8c3-49a9-bd97-46255d7b2e09" />
-
-
+<img width="959" height="525" alt="Screenshot 2026-11-26 105354" src="https://github.com/user-attachments/assets/1a1c6a85-e861-4672-a335-34497d15b9b5" />
 
 
 
