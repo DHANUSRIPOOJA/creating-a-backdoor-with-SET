@@ -66,12 +66,7 @@ SET starts my Kali Linux Webserver on port 80, with the fake Google account logi
 
 
 In windows IE, on giving the url http://192.168.1.2 (use appropriate IP address), the fake Google page is displayed. The victim can enter the username and password
-## OUTPUT
-<img width="522" height="364" alt="Screenshot 2026-11-26 104109" src="https://github.com/user-attachments/assets/8d72c07f-bbc4-4a23-b68d-4a02f1279b4e" />
 
-
-
-SET logs the information regarding the Google credentials:
 ## OUTPUT
 <img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/cacb49b8-2bc1-4519-a6a1-90e6ae0f29bd" />
 
@@ -80,7 +75,8 @@ SET logs the information regarding the Google credentials:
 
 SET logs the information in the xml file under /root/.set directory:
 ## OUTPUT
-<img width="959" height="525" alt="Screenshot 2026-11-26 105354" src="https://github.com/user-attachments/assets/1a1c6a85-e861-4672-a335-34497d15b9b5" />
+<img width="1186" height="734" alt="image" src="https://github.com/user-attachments/assets/03285ef5-612b-4f7b-ac7d-2a0c31dd1ce3" />
+
 
 
 
